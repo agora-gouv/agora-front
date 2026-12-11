@@ -27,7 +27,7 @@ useHead({
     Ce travail repose sur 120 auditions, une enquête nationale auprès des collectivités locales et un sondage sur un échantillon représentatif auprès de 2000 citoyens.
   </p>
   <p>
-    Le <a href="/Rapport_Mission_Gouvernementale_E_Balanant.pdf" target="_blank" rel="noreferrer noopener">rapport final</a> propose 24 mesures pour <b>institutionnaliser une démocratie continue afin de refonder notre pacte républicain.</b> Ces mesures incluent des propositions à droit constant et des pistes nécessitant un changement de la Loi&nbsp;:
+    Le <a href="/Rapport_Mission_Gouvernementale_E_Balanant_2.pdf" target="_blank" rel="noreferrer noopener">rapport final</a> propose 24 mesures pour <b>institutionnaliser une démocratie continue afin de refonder notre pacte républicain.</b> Ces mesures incluent des propositions à droit constant et des pistes nécessitant un changement de la Loi&nbsp;:
   </p>
   <div class="fr-mt-2w fr-mb-4w">
     <div class="fr-mb-2w">
